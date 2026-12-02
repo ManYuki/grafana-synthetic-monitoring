@@ -1,0 +1,6 @@
+screenshots/
+*.tfstate
+*.tfstate.*
+.terraform/
+*.log
+.env
